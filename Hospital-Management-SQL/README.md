@@ -1,60 +1,94 @@
-🏥 Hospital / Clinic Management System (SQL | MySQL)
-📌 Description
+# Hospital / Clinic Management System
 
-The Hospital / Clinic Management System is a SQL-only database project built using MySQL to manage real-world hospital operations such as patient records, doctor details, appointments, treatments, and payments.
+## Overview
 
-The project focuses on data integrity, automation, and reporting, similar to real hospital information systems.
+A MySQL-based database project designed to manage basic hospital and clinic operations. The project stores information about patients, doctors, appointments, treatments, and payments using relational tables and foreign key relationships.
 
-🔧 Key Features
+## Technologies Used
 
-Designed a normalized database for hospital operations
+- MySQL
+- SQL
+- MySQL Workbench
 
-Implemented foreign key relationships across multiple tables
+## Database Structure
 
-Automated workflows using stored procedures and triggers
+The project contains the following tables:
 
-Prevented invalid data entry using constraints and triggers
+| Table | Purpose |
+|---|---|
+| `patients` | Stores patient information |
+| `doctors` | Stores doctor details |
+| `appointments` | Manages patient appointments with doctors |
+| `treatments` | Stores treatment and diagnosis information |
+| `payments` | Records treatment payments and payment modes |
 
-Built analytical reports for revenue and doctor performance
+## Database Relationships
 
-🗄️ Database Tables
+- Patients can have multiple appointments.
+- Doctors can have multiple appointments.
+- Appointments are connected to treatments.
+- Treatments are connected to payment records.
 
-patients
+Foreign keys are used to connect related records across tables.
 
-doctors
+## SQL Features Used
 
-appointments
+- Database design
+- Table creation
+- Primary keys and foreign keys
+- Constraints
+- Joins
+- Data insertion
+- Views
+- Aggregate queries
+- Data analysis and reporting
 
-treatments
+## Reporting
 
-payments
+The project includes a `hospital_report` view that combines information from patients, doctors, appointments, treatments, and payments.
 
-📊 Sample Reports
+It provides information such as:
 
-Patient–Doctor appointment details
+- Patient name
+- Doctor name
+- Diagnosis
+- Treatment cost
+- Payment mode
 
-Doctor-wise earnings report
+## Project Files
 
-Total hospital revenue
+```text
+Hospital-Management-SQL/
+│
+├── README.md
+├── hospital_db_patients.sql
+├── hospital_db_doctors.sql
+├── hospital_db_appointments.sql
+├── hospital_db_treatments.sql
+├── hospital_db_payments.sql
+└── hospital_db_routines.sql
+```
 
-Payment mode analysis
+## How to Run
 
-⚙️ Automation
+1. Open MySQL Workbench.
+2. Create or select the `hospital_db` database.
+3. Execute the SQL files in the following order:
 
-Stored procedure to add appointments
+   - `hospital_db_patients.sql`
+   - `hospital_db_doctors.sql`
+   - `hospital_db_appointments.sql`
+   - `hospital_db_treatments.sql`
+   - `hospital_db_payments.sql`
+   - `hospital_db_routines.sql`
 
-Trigger to prevent negative payments
+4. Explore the tables and execute SQL queries to analyze hospital data.
 
-🛠️ Skills Demonstrated
+## Learning Outcomes
 
-SQL, MySQL, Joins, Stored Procedures, Triggers, Views, Database Design, Data Validation
+This project helped practice relational database design, SQL queries, foreign key relationships, data management, and creating a reporting view using MySQL.
 
-▶️ How to Run
+---
 
-Open MySQL Workbench
-
-Run schema.sql to create database and tables
-
-Run data.sql to insert sample data
-
-Execute procedures, triggers, and reporting queries
+Project Type: SQL Database Project  
+Database: MySQL
